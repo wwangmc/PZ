@@ -1,0 +1,9 @@
+Package: local.receiptbatch
+Name: ReceiptBatch
+Version: 0.1.0
+Architecture: iphoneos-arm
+Description: Configurable receipt task client for iOS 13 and 14 rootful devices.
+Maintainer: Local Build
+Author: Local Build
+Section: Utilities
+Depends: firmware (>= 13.0)

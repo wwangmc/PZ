@@ -1,0 +1,5 @@
+.theos/
+packages/
+*.dSYM/
+.DS_Store
+Resources/Frameworks/openssl.framework/

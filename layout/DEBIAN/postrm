@@ -1,0 +1,5 @@
+#!/bin/sh
+if command -v uicache >/dev/null 2>&1; then
+    uicache -u /Applications/ReceiptBatch.app || uicache || true
+fi
+exit 0

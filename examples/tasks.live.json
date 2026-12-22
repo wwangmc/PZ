@@ -1,0 +1,15 @@
+[
+  {
+    "taskId": "FILL_UNIQUE_TASK_ID",
+    "appId": "FILL_NUMERIC_APP_STORE_ID",
+    "country": "us",
+    "username": "",
+    "password": "",
+    "session": {
+      "dsid": "",
+      "authToken": "",
+      "cookie": "",
+      "adsid": ""
+    }
+  }
+]
